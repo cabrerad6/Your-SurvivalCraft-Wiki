@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Strategy Guides — SurvivalCraft Wiki</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-icon">⛏️</span>
+      <span class="brand-text">SurvivalCraft<span class="brand-accent">Wiki</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="guides.html" class="active">Guides</a></li>
+      <li><a href="tips.html">Quick Tips</a></li>
+      <li><a href="process.html">How I Made This</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <h1 class="page-title">📖 Strategy Guides</h1>
+      <p class="page-sub">Everything you need to build a safer, smarter Minecraft survival base</p>
+      <!-- Quick Nav -->
+      <div class="guide-nav">
+        <a href="#location"  class="gnav-pill">🗺️ Location</a>
+        <a href="#defense"   class="gnav-pill">🛡️ Defense</a>
+        <a href="#storage"   class="gnav-pill">📦 Storage</a>
+        <a href="#farms"     class="gnav-pill">🌾 Farms</a>
+        <a href="#mining"    class="gnav-pill">⛏️ Mining</a>
+        <a href="#lighting"  class="gnav-pill">🔦 Lighting</a>
+        <a href="#expansion" class="gnav-pill">📐 Expansion</a>
+        <a href="#basetypes" class="gnav-pill">🏠 Base Types</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container guides-container">
+
+    <!-- =================== LOCATION =================== -->
+    <article class="guide-article" id="location">
+      <div class="ga-header location-header">
+        <div class="ga-icon">🗺️</div>
+        <div>
+          <span class="ga-category">Foundation</span>
+          <h2>Choosing a Base Location</h2>
+          <p class="ga-intro">Your base location determines everything from resource access to mob pressure. Don't build anywhere — build smart.</p>
+        </div>
+      </div>
+      <div class="ga-body">
+        <div class="rule-cards">
+          <div class="rule-card rc-green">
+            <div class="rc-title">✅ DO: Build near a biome border</div>
+            <p>Biome borders give you access to multiple wood types, animals, and crop conditions within walking distance.</p>
+          </div>
+          <div class="rule-card rc-green">
+            <div class="rc-title">✅ DO: Stay within 500 blocks of spawn</div>
+            <p>Early game, you want to respawn near your bed. Being too far from spawn means a long, dangerous walk back.</p>
+          </div>
+          <div class="rule-card rc-red">
+            <div class="rc-title">❌ DON'T: Build in a desert early on</div>
+            <p>Deserts have no wood, very few animals, and no grass — all things you critically need in early survival.</p>
+          </div>
+          <div class="rule-card rc-red">
+            <div class="rc-title">❌ DON'T: Build on a flat plain with no cover</div>
+            <p>Flat plains are easy to navigate but leave you completely exposed to mob attacks from all directions at night.</p>
+          </div>
+        </div>
+
+        <div class="checklist-box">
+          <h3>🗹 Location Checklist</h3>
+          <ul class="checklist">
+            <li><span class="cb">☐</span> Near water (river, lake, or ocean) for fishing and hydration</li>
+            <li><span class="cb">☐</span> Access to trees within 20 blocks</li>
+            <li><span class="cb">☐</span> Flat-ish terrain for easier building</li>
+            <li><span class="cb">☐</span> Not inside a swamp or mushroom island</li>
+            <li><span class="cb">☐</span> Close to coal deposits (you'll see them on cliff faces)</li>
+            <li><span class="cb">☐</span> Defensible high ground nearby</li>
+          </ul>
+        </div>
+
+        <div class="tier-table">
+          <h3>📊 Biome Ratings for Early Bases</h3>
+          <div class="tier-row tier-s"><span class="tier-label">S Tier</span><span class="tier-items">Plains · Forest · Meadow</span></div>
+          <div class="tier-row tier-a"><span class="tier-label">A Tier</span><span class="tier-items">Taiga · Savanna · River Valley</span></div>
+          <div class="tier-row tier-b"><span class="tier-label">B Tier</span><span class="tier-items">Mountain · Jungle (edge) · Birch Forest</span></div>
+          <div class="tier-row tier-c"><span class="tier-label">C Tier</span><span class="tier-items">Desert · Snowy Tundra · Badlands</span></div>
+          <div class="tier-row tier-d"><span class="tier-label">D Tier</span><span class="tier-items">Deep Ocean · Mushroom Island · Swamp</span></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- =================== DEFENSE =================== -->
+    <article class="guide-article" id="defense">
+      <div class="ga-header defense-header">
+        <div class="ga-icon">🛡️</div>
+        <div>
+          <span class="ga-category">Defense</span>
+          <h2>Defending Against Mobs</h2>
+          <p class="ga-intro">A base that can't survive the night is just a temporary shelter. Build layers of defense to keep threats out.</p>
+        </div>
+      </div>
+      <div class="ga-body">
+        <div class="layers-diagram">
+          <h3>🧱 Defense Layers (Outside → In)</h3>
+          <div class="layer-stack">
+            <div class="layer l1"><span class="layer-num">Layer 1</span><span class="layer-name">Perimeter Lighting</span><span class="layer-desc">Torches or glowstone every 10 blocks around your base</span></div>
+            <div class="layer l2"><span class="layer-num">Layer 2</span><span class="layer-name">Outer Wall (2–3 blocks tall)</span><span class="layer-desc">Cobblestone or stone wall to stop ground mobs</span></div>
+            <div class="layer l3"><span class="layer-num">Layer 3</span><span class="layer-name">Moat or Cactus Strip</span><span class="layer-desc">Water moat or cactus row slows and damages mobs</span></div>
+            <div class="layer l4"><span class="layer-num">Layer 4</span><span class="layer-name">Iron/Wooden Door with Overhang</span><span class="layer-desc">Overhang prevents spiders climbing over walls</span></div>
+            <div class="layer l5"><span class="layer-num">Layer 5</span><span class="layer-name">Inner Lighting</span><span class="layer-desc">Every room must be light level 1+ to prevent spawns</span></div>
+          </div>
+        </div>
+
+        <div class="rule-cards">
+          <div class="rule-card rc-blue">
+            <div class="rc-title">💡 Spider Tip</div>
+            <p>Spiders can climb walls. Add a 1-block overhang or place fence on top of walls to block them.</p>
+          </div>
+          <div class="rule-card rc-blue">
+            <div class="rc-title">💡 Creeper Tip</div>
+            <p>Cats scare creepers. Keep a tamed cat inside your base — creepers will turn and run.</p>
+          </div>
+          <div class="rule-card rc-blue">
+            <div class="rc-title">💡 Skeleton Tip</div>
+            <p>Skeletons shoot from 16 blocks away. Build walls at least 3 blocks tall so arrows can't arc over.</p>
+          </div>
+        </div>
+
+        <div class="checklist-box">
+          <h3>🗹 Defense Checklist</h3>
+          <ul class="checklist">
+            <li><span class="cb">☐</span> Wall surrounds the entire base (no gaps)</li>
+            <li><span class="cb">☐</span> All wall tops are lit or overhanged</li>
+            <li><span class="cb">☐</span> Gate/door has no 2-tall gap (zombies can break wooden doors)</li>
+            <li><span class="cb">☐</span> No dark spots in or around the base</li>
+            <li><span class="cb">☐</span> Bed is protected inside a room, not just in the open</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- =================== STORAGE =================== -->
+    <article class="guide-article" id="storage">
+      <div class="ga-header storage-header">
+        <div class="ga-icon">📦</div>
+        <div>
+          <span class="ga-category">Organization</span>
+          <h2>Storage Layout</h2>
+          <p class="ga-intro">A disorganized storage room will cost you hours of your life searching for that one piece of iron. Build it right from the start.</p>
+        </div>
+      </div>
+      <div class="ga-body">
+        <div class="storage-diagram">
+          <h3>📦 Recommended Chest Categories</h3>
+          <div class="chest-grid">
+            <div class="chest-cat cc-wood">🪵<br/><strong>Wood & Logs</strong><br/><small>All log types, planks, sticks</small></div>
+            <div class="chest-cat cc-stone">🪨<br/><strong>Stone & Ores</strong><br/><small>Cobble, stone, gravel, ores</small></div>
+            <div class="chest-cat cc-food">🍖<br/><strong>Food</strong><br/><small>Raw, cooked, crops</small></div>
+            <div class="chest-cat cc-tools">⚔️<br/><strong>Tools & Weapons</strong><br/><small>Armor, swords, bows</small></div>
+            <div class="chest-cat cc-farm">🌾<br/><strong>Farm Output</strong><br/><small>Seeds, dye, flowers, bones</small></div>
+            <div class="chest-cat cc-misc">🎒<br/><strong>Misc / Overflow</strong><br/><small>Everything else</small></div>
+          </div>
+        </div>
+
+        <div class="tip-callout">
+          <span class="tc-icon">💡</span>
+          <div>
+            <strong>Pro Tip: Use Item Frames</strong>
+            <p>Place an item frame on every chest with one item inside showing what it contains. You'll never open the wrong chest again.</p>
+          </div>
+        </div>
+
+        <div class="rule-cards">
+          <div class="rule-card rc-green">
+            <div class="rc-title">✅ Keep a "Dump Chest" by the door</div>
+            <p>When you return from mining, dump everything in this chest first. Sort later — not when you're hungry and low on HP.</p>
+          </div>
+          <div class="rule-card rc-green">
+            <div class="rc-title">✅ Put important chests at eye level</div>
+            <p>Position your most-used chests (food, tools) at player height so you don't have to crouch every time.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- =================== FARMS =================== -->
+    <article class="guide-article" id="farms">
+      <div class="ga-header farms-header">
+        <div class="ga-icon">🌾</div>
+        <div>
+          <span class="ga-category">Resources</span>
+          <h2>Essential Farm Setup</h2>
+          <p class="ga-intro">These 5 farms are not optional — they're the backbone of every successful survival base. Build them in this order.</p>
+        </div>
+      </div>
+      <div class="ga-body">
+        <div class="farm-priority">
+          <h3>🏗️ Farm Build Order (Priority)</h3>
+          <div class="farm-list">
+            <div class="farm-item fi-1">
+              <span class="fi-rank">1</span>
+              <div class="fi-content">
+                <strong>🌾 Wheat/Carrot/Potato Farm</strong>
+                <p>Your first farm. Needs dirt, water within 4 blocks, and sunlight or sky access. 9×9 plot minimum. Solves your food problem on Day 2.</p>
+                <div class="fi-tags"><span>Food</span><span>Easy</span><span>Day 1–2</span></div>
+              </div>
+            </div>
+            <div class="farm-item fi-2">
+              <span class="fi-rank">2</span>
+              <div class="fi-content">
+                <strong>🐄 Animal Farm (Cows/Chickens/Pigs)</strong>
+                <p>Trap 2 animals of the same species in a pen. Breed them with wheat/seeds. Gives leather, feathers, and reliable cooked meat.</p>
+                <div class="fi-tags"><span>Food</span><span>Easy</span><span>Day 3–5</span></div>
+              </div>
+            </div>
+            <div class="farm-item fi-3">
+              <span class="fi-rank">3</span>
+              <div class="fi-content">
+                <strong>🎋 Tree Farm (Any wood type)</strong>
+                <p>Plant a 5×5 grid of saplings with room to grow. Gives you endless wood without traveling. Essential for mid-game construction.</p>
+                <div class="fi-tags"><span>Building</span><span>Easy</span><span>Day 3–7</span></div>
+              </div>
+            </div>
+            <div class="farm-item fi-4">
+              <span class="fi-rank">4</span>
+              <div class="fi-content">
+                <strong>💀 Mob Farm (XP + Drops)</strong>
+                <p>Find a dungeon or build a dark room mob spawner. Gives XP for enchanting, plus drops like string, arrows, and rotten flesh (which can be fed to wolves).</p>
+                <div class="fi-tags"><span>XP</span><span>Medium</span><span>Week 1+</span></div>
+              </div>
+            </div>
+            <div class="farm-item fi-5">
+              <span class="fi-rank">5</span>
+              <div class="fi-content">
+                <strong>🍄 Mushroom/Cactus Farm</strong>
+                <p>Cactus grows in sand without water. Mushrooms grow underground in low light. Both are great auto-farmable resources for dye and stew.</p>
+                <div class="fi-tags"><span>Resources</span><span>Easy</span><span>Week 1+</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- =================== MINING =================== -->
+    <article class="guide-article" id="mining">
+      <div class="ga-header mining-header">
+        <div class="ga-icon">⛏️</div>
+        <div>
+          <span class="ga-category">Resources</span>
+          <h2>Mining Setup</h2>
+          <p class="ga-intro">Random digging is inefficient. Use a proven mine layout to maximize ore finds per block mined.</p>
+        </div>
+      </div>
+      <div class="ga-body">
+        <div class="mine-diagram">
+          <h3>⛏️ Branch Mine Layout</h3>
+          <div class="mine-visual">
+            <div class="mine-main-tunnel">Main Tunnel (2×1 tall)</div>
+            <div class="mine-branches">
+              <div class="mine-branch">← Branch (every 3 blocks)</div>
+              <div class="mine-branch">← Branch</div>
+              <div class="mine-branch">← Branch</div>
+              <div class="mine-branch branch-right">Branch →</div>
+              <div class="mine-branch branch-right">Branch →</div>
+              <div class="mine-branch branch-right">Branch →</div>
+            </div>
+          </div>
+          <p class="diagram-note">Branch every 3 blocks to expose the maximum number of blocks with minimal mining.</p>
+        </div>
+
+        <div class="ore-depths">
+          <h3>💎 Best Mining Depths (Java 1.18+)</h3>
+          <div class="ore-table">
+            <div class="ore-row"><span class="ore-icon">🪨</span><span class="ore-name">Coal</span><span class="ore-depth">Y: 95–136 (peak)</span><span class="ore-tag ot-easy">Common</span></div>
+            <div class="ore-row"><span class="ore-icon">🔩</span><span class="ore-name">Iron</span><span class="ore-depth">Y: 15–232 (peaks at 16 and 232)</span><span class="ore-tag ot-easy">Common</span></div>
+            <div class="ore-row"><span class="ore-icon">✨</span><span class="ore-name">Gold</span><span class="ore-depth">Y: -16 to -64 (deepslate)</span><span class="ore-tag ot-med">Medium</span></div>
+            <div class="ore-row"><span class="ore-icon">💙</span><span class="ore-name">Lapis</span><span class="ore-depth">Y: 0 (center peak)</span><span class="ore-tag ot-med">Medium</span></div>
+            <div class="ore-row"><span class="ore-icon">💎</span><span class="ore-name">Diamond</span><span class="ore-depth">Y: -58 to -64</span><span class="ore-tag ot-rare">Rare</span></div>
+            <div class="ore-row"><span class="ore-icon">🔮</span><span class="ore-name">Ancient Debris</span><span class="ore-depth">Y: 15 (Nether)</span><span class="ore-tag ot-rare">Very Rare</span></div>
+          </div>
+        </div>
+
+        <div class="tip-callout">
+          <span class="tc-icon">⚡</span>
+          <div>
+            <strong>Strip Mine at Y=-54</strong>
+            <p>This level gives you access to diamonds while avoiding most lava lakes. Bring lots of torches, a water bucket, and food.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- =================== LIGHTING =================== -->
+    <article class="guide-article" id="lighting">
+      <div class="ga-header lighting-header">
+        <div class="ga-icon">🔦</div>
+        <div>
+          <span class="ga-category">Defense</span>
+          <h2>Lighting Your Base</h2>
+          <p class="ga-intro">In Minecraft 1.18+, mobs spawn at light level 0. Your entire base interior and perimeter must be lit to prevent spawns.</p>
+        </div>
+      </div>
+      <div class="ga-body">
+        <div class="light-sources">
+          <h3>💡 Best Light Sources Compared</h3>
+          <div class="light-table">
+            <div class="light-header-row">
+              <span>Source</span><span>Light Level</span><span>Mob Proof</span><span>Notes</span>
+            </div>
+            <div class="light-row"><span>🕯️ Torch</span><span>14</span><span class="yes">✅ Yes</span><span>Most available, can't be placed on ceilings sideways</span></div>
+            <div class="light-row"><span>🔆 Glowstone</span><span>15</span><span class="yes">✅ Yes</span><span>Best light level, found in Nether</span></div>
+            <div class="light-row"><span>🔷 Sea Lantern</span><span>15</span><span class="yes">✅ Yes</span><span>Stylish, found in ocean monuments</span></div>
+            <div class="light-row"><span>🟡 Lantern</span><span>15</span><span class="yes">✅ Yes</span><span>Can hang from ceilings, looks great</span></div>
+            <div class="light-row"><span>🟠 Shroomlight</span><span>15</span><span class="yes">✅ Yes</span><span>From Crimson/Warped forests</span></div>
+            <div class="light-row"><span>🟢 Glow Berries</span><span>14</span><span class="yes">✅ Yes</span><span>Decorative cave lighting</span></div>
+          </div>
+        </div>
+
+        <div class="rule-cards">
+          <div class="rule-card rc-green">
+            <div class="rc-title">✅ The 10-Block Rule</div>
+            <p>Place torches every 10 blocks in corridors and every 5 blocks in rooms where you spend time. No dark corners.</p>
+          </div>
+          <div class="rule-card rc-red">
+            <div class="rc-title">❌ Don't Forget the Roof</div>
+            <p>If your base has a flat roof that mobs can walk on, phantoms will spawn above and skeletons will shoot down. Light the roof too.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- =================== EXPANSION =================== -->
+    <article class="guide-article" id="expansion">
+      <div class="ga-header expansion-header">
+        <div class="ga-icon">📐</div>
+        <div>
+          <span class="ga-category">Planning</span>
+          <h2>Expansion Planning</h2>
+          <p class="ga-intro">Most bases hit a wall (pun intended) because no expansion space was planned. Think modular from Day 1.</p>
+        </div>
+      </div>
+      <div class="ga-body">
+        <div class="phases">
+          <h3>🗓️ Base Growth Phases</h3>
+          <div class="phase-timeline">
+            <div class="phase p-1">
+              <div class="phase-dot"></div>
+              <div class="phase-content">
+                <strong>Phase 1: Shelter (Day 1–3)</strong>
+                <p>Basic 5×5 room, bed, crafting table, furnace, one chest. Survival only. No aesthetics yet.</p>
+              </div>
+            </div>
+            <div class="phase p-2">
+              <div class="phase-dot"></div>
+              <div class="phase-content">
+                <strong>Phase 2: Established Base (Day 3–14)</strong>
+                <p>Storage room, farm, mob-proofed walls, bed in a separate room. Now you can survive nights comfortably.</p>
+              </div>
+            </div>
+            <div class="phase p-3">
+              <div class="phase-dot"></div>
+              <div class="phase-content">
+                <strong>Phase 3: Resource Hub (Week 2–4)</strong>
+                <p>Enchanting room, smelting array, mob farm, nether portal room, organized farms. Expansion wing added.</p>
+              </div>
+            </div>
+            <div class="phase p-4">
+              <div class="phase-dot"></div>
+              <div class="phase-content">
+                <strong>Phase 4: Megabase (Month 1+)</strong>
+                <p>Multiple buildings, outposts, trading hall, automatic farms, and aesthetic landscaping.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tip-callout">
+          <span class="tc-icon">📐</span>
+          <div>
+            <strong>Leave a Building Buffer</strong>
+            <p>When placing your first room, leave at least 10 empty blocks in every direction before any walls or terrain. You'll need that space later.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- =================== BASE TYPES =================== -->
+    <article class="guide-article" id="basetypes">
+      <div class="ga-header basetypes-header">
+        <div class="ga-icon">🏠</div>
+        <div>
+          <span class="ga-category">Comparison</span>
+          <h2>Best Base Types</h2>
+          <p class="ga-intro">Each base type has different strengths. Here's a detailed breakdown to help you choose.</p>
+        </div>
+      </div>
+      <div class="ga-body">
+        <div class="basetype-full-cards">
+
+          <div class="btf-card">
+            <div class="btf-header cave-bg">
+              <span class="btf-icon">🪨</span>
+              <h3>Cave Base</h3>
+            </div>
+            <div class="btf-body">
+              <p>You convert an existing cave system into your base. The stone walls provide natural defense against mobs and explosions.</p>
+              <div class="btf-bars">
+                <div class="bar-row"><label>Defense</label><div class="bbar"><div class="bbar-fill" style="width:85%;background:#2ED573"></div></div><span>85</span></div>
+                <div class="bar-row"><label>Resources</label><div class="bbar"><div class="bbar-fill" style="width:90%;background:#3DB5FF"></div></div><span>90</span></div>
+                <div class="bar-row"><label>Expansion</label><div class="bbar"><div class="bbar-fill" style="width:55%;background:#FFD93D"></div></div><span>55</span></div>
+                <div class="bar-row"><label>Beginner</label><div class="bbar"><div class="bbar-fill" style="width:70%;background:#FF6B6B"></div></div><span>70</span></div>
+              </div>
+              <div class="btf-pcons">
+                <div><strong>👍 Pros</strong><ul><li>Natural mob protection</li><li>Already close to ores</li><li>Free walls and ceiling</li><li>Low building material cost</li></ul></div>
+                <div><strong>👎 Cons</strong><ul><li>Irregular shape is hard to expand</li><li>Needs lots of lighting</li><li>May connect to dangerous caves below</li></ul></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="btf-card">
+            <div class="btf-header mountain-bg">
+              <span class="btf-icon">⛰️</span>
+              <h3>Mountain Base</h3>
+            </div>
+            <div class="btf-body">
+              <p>You carve into or build on top of a mountain. Offers elevation advantages and natural stone walls.</p>
+              <div class="btf-bars">
+                <div class="bar-row"><label>Defense</label><div class="bbar"><div class="bbar-fill" style="width:78%;background:#2ED573"></div></div><span>78</span></div>
+                <div class="bar-row"><label>Resources</label><div class="bbar"><div class="bbar-fill" style="width:80%;background:#3DB5FF"></div></div><span>80</span></div>
+                <div class="bar-row"><label>Expansion</label><div class="bbar"><div class="bbar-fill" style="width:65%;background:#FFD93D"></div></div><span>65</span></div>
+                <div class="bar-row"><label>Beginner</label><div class="bbar"><div class="bbar-fill" style="width:60%;background:#FF6B6B"></div></div><span>60</span></div>
+              </div>
+              <div class="btf-pcons">
+                <div><strong>👍 Pros</strong><ul><li>High vantage point</li><li>Impressive visuals</li><li>Natural stone material</li><li>Hard for mobs to reach</li></ul></div>
+                <div><strong>👎 Cons</strong><ul><li>Hard terrain to work with</li><li>Falls are deadly early game</li><li>Harder to place farms flat</li></ul></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="btf-card">
+            <div class="btf-header underground-bg">
+              <span class="btf-icon">🌑</span>
+              <h3>Underground Base</h3>
+            </div>
+            <div class="btf-body">
+              <p>You dig out a custom base entirely below ground. Maximum protection and privacy from all surface threats.</p>
+              <div class="btf-bars">
+                <div class="bar-row"><label>Defense</label><div class="bbar"><div class="bbar-fill" style="width:92%;background:#2ED573"></div></div><span>92</span></div>
+                <div class="bar-row"><label>Resources</label><div class="bbar"><div class="bbar-fill" style="width:88%;background:#3DB5FF"></div></div><span>88</span></div>
+                <div class="bar-row"><label>Expansion</label><div class="bbar"><div class="bbar-fill" style="width:82%;background:#FFD93D"></div></div><span>82</span></div>
+                <div class="bar-row"><label>Beginner</label><div class="bbar"><div class="bbar-fill" style="width:45%;background:#FF6B6B"></div></div><span>45</span></div>
+              </div>
+              <div class="btf-pcons">
+                <div><strong>👍 Pros</strong><ul><li>Best mob protection</li><li>Custom layout possible</li><li>Close to diamonds</li><li>Hidden and secure</li></ul></div>
+                <div><strong>👎 Cons</strong><ul><li>No sunlight for crops</li><li>Lots of digging required</li><li>Risk of hitting lava/caves</li></ul></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="btf-card">
+            <div class="btf-header village-bg">
+              <span class="btf-icon">🏘️</span>
+              <h3>Village Base</h3>
+            </div>
+            <div class="btf-body">
+              <p>You take over an existing village, fortify it, and use it as your base. Access to trading and pre-built structures.</p>
+              <div class="btf-bars">
+                <div class="bar-row"><label>Defense</label><div class="bbar"><div class="bbar-fill" style="width:65%;background:#2ED573"></div></div><span>65</span></div>
+                <div class="bar-row"><label>Resources</label><div class="bbar"><div class="bbar-fill" style="width:72%;background:#3DB5FF"></div></div><span>72</span></div>
+                <div class="bar-row"><label>Expansion</label><div class="bbar"><div class="bbar-fill" style="width:75%;background:#FFD93D"></div></div><span>75</span></div>
+                <div class="bar-row"><label>Beginner</label><div class="bbar"><div class="bbar-fill" style="width:88%;background:#FF6B6B"></div></div><span>88</span></div>
+              </div>
+              <div class="btf-pcons">
+                <div><strong>👍 Pros</strong><ul><li>Villager trading post</li><li>Pre-built beds and structures</li><li>Iron golem defense</li><li>Easiest early start</li></ul></div>
+                <div><strong>👎 Cons</strong><ul><li>Raids from pillagers</li><li>Zombie siege attacks</li><li>Needs major fortification</li></ul></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </article>
+
+  </div><!-- end container -->
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><span class="brand-icon">⛏️</span> SurvivalCraft<span class="brand-accent">Wiki</span></div>
+      <p>A Minecraft Survival Base Strategy resource &bull; CSIT 212 Final Project &bull; Built with AI 🤖</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

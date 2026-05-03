@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SurvivalCraft Wiki — Minecraft Base Strategy</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-icon">⛏️</span>
+      <span class="brand-text">SurvivalCraft<span class="brand-accent">Wiki</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="guides.html">Guides</a></li>
+      <li><a href="tips.html">Quick Tips</a></li>
+      <li><a href="process.html">How I Made This</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle menu">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-pixels"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Minecraft Survival Strategy</div>
+      <h1 class="hero-title">Build Smarter.<br/><span class="text-green">Survive Longer.</span></h1>
+      <p class="hero-sub">Your go-to wiki for Minecraft survival base strategy. Learn how to choose locations, defend against mobs, optimize storage, set up farms, and plan for long-term expansion.</p>
+      <div class="hero-btns">
+        <a href="guides.html" class="btn btn-primary">Browse Guides 📖</a>
+        <a href="tips.html" class="btn btn-ghost">Quick Tips ⚡</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="pixel-base">
+        <div class="pb-row r1">
+          <span class="pb b-grass"></span><span class="pb b-grass"></span><span class="pb b-grass"></span><span class="pb b-grass"></span><span class="pb b-grass"></span>
+        </div>
+        <div class="pb-row r2">
+          <span class="pb b-dirt"></span><span class="pb b-wood"></span><span class="pb b-wood"></span><span class="pb b-wood"></span><span class="pb b-dirt"></span>
+        </div>
+        <div class="pb-row r3">
+          <span class="pb b-dirt"></span><span class="pb b-window"></span><span class="pb b-door"></span><span class="pb b-window"></span><span class="pb b-dirt"></span>
+        </div>
+        <div class="pb-row r4">
+          <span class="pb b-stone"></span><span class="pb b-stone"></span><span class="pb b-stone"></span><span class="pb b-stone"></span><span class="pb b-stone"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stat-item"><span class="stat-num">7</span><span class="stat-label">Strategy Guides</span></div>
+    <div class="stat-item"><span class="stat-num">4</span><span class="stat-label">Base Types</span></div>
+    <div class="stat-item"><span class="stat-num">20+</span><span class="stat-label">Quick Tips</span></div>
+    <div class="stat-item"><span class="stat-num">10</span><span class="stat-label">Beginner Mistakes</span></div>
+  </div>
+
+  <!-- GUIDE CATEGORIES PREVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">📚 Strategy Guides</h2>
+        <p class="section-sub">Short, focused guides for every part of your survival base</p>
+      </div>
+      <div class="guide-grid">
+        <a href="guides.html#location" class="guide-card">
+          <div class="gc-icon">🗺️</div>
+          <h3>Base Location</h3>
+          <p>How to pick the safest, most strategic spot for your base</p>
+          <span class="gc-tag">Foundation</span>
+        </a>
+        <a href="guides.html#defense" class="guide-card">
+          <div class="gc-icon">🛡️</div>
+          <h3>Mob Defense</h3>
+          <p>Walls, lighting, and traps to keep your base mob-free</p>
+          <span class="gc-tag">Defense</span>
+        </a>
+        <a href="guides.html#storage" class="guide-card">
+          <div class="gc-icon">📦</div>
+          <h3>Storage Layout</h3>
+          <p>Organize your chests for maximum efficiency</p>
+          <span class="gc-tag">Organization</span>
+        </a>
+        <a href="guides.html#farms" class="guide-card">
+          <div class="gc-icon">🌾</div>
+          <h3>Farm Setup</h3>
+          <p>Essential farms every survival base needs to thrive</p>
+          <span class="gc-tag">Resources</span>
+        </a>
+        <a href="guides.html#mining" class="guide-card">
+          <div class="gc-icon">⛏️</div>
+          <h3>Mining Setup</h3>
+          <p>Branch mine layouts and strip mining strategies</p>
+          <span class="gc-tag">Resources</span>
+        </a>
+        <a href="guides.html#lighting" class="guide-card">
+          <div class="gc-icon">🔦</div>
+          <h3>Lighting</h3>
+          <p>Prevent mob spawns inside and around your base</p>
+          <span class="gc-tag">Defense</span>
+        </a>
+        <a href="guides.html#expansion" class="guide-card">
+          <div class="gc-icon">📐</div>
+          <h3>Expansion Planning</h3>
+          <p>How to grow your base without tearing it all down</p>
+          <span class="gc-tag">Planning</span>
+        </a>
+      </div>
+      <div class="section-cta">
+        <a href="guides.html" class="btn btn-primary">View All Guides →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BASE TYPES PREVIEW -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">🏠 Best Base Types</h2>
+        <p class="section-sub">Compare the 4 most popular base styles in Minecraft survival</p>
+      </div>
+      <div class="base-type-row">
+        <div class="base-type-card bt-cave">
+          <div class="bt-icon">🪨</div>
+          <h3>Cave Base</h3>
+          <div class="bt-rating">
+            <span class="rating-bar" style="--r:85%"></span>
+            <small>Defense: 85%</small>
+          </div>
+          <ul class="bt-pros">
+            <li>✅ Natural protection</li>
+            <li>✅ Already underground</li>
+            <li>❌ Hard to expand</li>
+          </ul>
+          <a href="guides.html#basetypes" class="bt-link">Learn More →</a>
+        </div>
+        <div class="base-type-card bt-mountain">
+          <div class="bt-icon">⛰️</div>
+          <h3>Mountain Base</h3>
+          <div class="bt-rating">
+            <span class="rating-bar" style="--r:78%"></span>
+            <small>Defense: 78%</small>
+          </div>
+          <ul class="bt-pros">
+            <li>✅ Great vantage point</li>
+            <li>✅ Scenic and moddable</li>
+            <li>❌ Hard terrain</li>
+          </ul>
+          <a href="guides.html#basetypes" class="bt-link">Learn More →</a>
+        </div>
+        <div class="base-type-card bt-underground">
+          <div class="bt-icon">🌑</div>
+          <h3>Underground Base</h3>
+          <div class="bt-rating">
+            <span class="rating-bar" style="--r:92%"></span>
+            <small>Defense: 92%</small>
+          </div>
+          <ul class="bt-pros">
+            <li>✅ Best mob protection</li>
+            <li>✅ Near ores</li>
+            <li>❌ No sunlight</li>
+          </ul>
+          <a href="guides.html#basetypes" class="bt-link">Learn More →</a>
+        </div>
+        <div class="base-type-card bt-village">
+          <div class="bt-icon">🏘️</div>
+          <h3>Village Base</h3>
+          <div class="bt-rating">
+            <span class="rating-bar" style="--r:65%"></span>
+            <small>Defense: 65%</small>
+          </div>
+          <ul class="bt-pros">
+            <li>✅ Villager trading</li>
+            <li>✅ Pre-built structures</li>
+            <li>❌ Needs heavy defense</li>
+          </ul>
+          <a href="guides.html#basetypes" class="bt-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEGINNER MISTAKES PREVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">⚠️ Top Beginner Mistakes</h2>
+        <p class="section-sub">Don't let these classic errors ruin your survival run</p>
+      </div>
+      <div class="mistakes-grid">
+        <div class="mistake-card">
+          <span class="mk-num">01</span>
+          <div>
+            <h4>Building with dirt or wood only</h4>
+            <p>Dirt and wood burn and are the easiest blocks to break. Switch to cobblestone ASAP.</p>
+          </div>
+        </div>
+        <div class="mistake-card">
+          <span class="mk-num">02</span>
+          <div>
+            <h4>No lighting inside the base</h4>
+            <p>Mobs will spawn inside if any room is too dark. Light level must be above 0 in 1.18+.</p>
+          </div>
+        </div>
+        <div class="mistake-card">
+          <span class="mk-num">03</span>
+          <div>
+            <h4>Building too far from resources</h4>
+            <p>Building in the middle of a desert or ocean looks cool but makes survival miserable early on.</p>
+          </div>
+        </div>
+        <div class="mistake-card">
+          <span class="mk-num">04</span>
+          <div>
+            <h4>No storage system from Day 1</h4>
+            <p>Dumping everything into one chest turns into chaos. Label and categorize from the start.</p>
+          </div>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="tips.html#mistakes" class="btn btn-outline">See All 10 Mistakes →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK TIPS STRIP -->
+  <section class="tips-strip">
+    <div class="tips-strip-inner">
+      <div class="strip-header">⚡ Quick Tip</div>
+      <div class="strip-tip" id="stripTip">Loading tip...</div>
+      <button class="strip-btn" onclick="rotateTip()">Next Tip →</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon">⛏️</span> SurvivalCraft<span class="brand-accent">Wiki</span>
+      </div>
+      <p>A Minecraft Survival Base Strategy resource &bull; CSIT 212 Final Project &bull; Built with AI 🤖</p>
+      <p><a href="process.html">How I Made This →</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

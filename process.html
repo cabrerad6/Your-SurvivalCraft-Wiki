@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>How I Made This — SurvivalCraft Wiki</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-icon">⛏️</span>
+      <span class="brand-text">SurvivalCraft<span class="brand-accent">Wiki</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="guides.html">Guides</a></li>
+      <li><a href="tips.html">Quick Tips</a></li>
+      <li><a href="process.html" class="active">How I Made This</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleNav()">☰</button>
+  </nav>
+
+  <div class="page-hero">
+    <div class="container">
+      <div class="proc-badge">CSIT 212 Final Project</div>
+      <h1 class="page-title">How I Made This 🤖</h1>
+      <p class="page-sub">This entire website was built by prompting an AI tool (Claude by Anthropic). I wrote zero lines of code manually. Below are the major prompts I used and what each one produced.</p>
+    </div>
+  </div>
+
+  <div class="container process-container">
+
+    <!-- TOOLS USED -->
+    <section class="proc-section">
+      <h2 class="proc-title">🛠️ Tools Used</h2>
+      <div class="tool-chips">
+        <span class="tool-chip">🤖 Claude AI by Anthropic</span>
+        <span class="tool-chip">💻 GitHub</span>
+        <span class="tool-chip">🌐 GitHub Pages</span>
+        <span class="tool-chip">🖥️ HTML5</span>
+        <span class="tool-chip">🎨 CSS3</span>
+        <span class="tool-chip">⚡ JavaScript</span>
+      </div>
+    </section>
+
+    <!-- PROMPT LOG -->
+    <section class="proc-section">
+      <h2 class="proc-title">📋 Major Prompts &amp; Results</h2>
+
+      <div class="proc-entry">
+        <div class="pe-num">Prompt 1</div>
+        <div class="pe-body">
+          <div class="pe-prompt">
+            <strong>The Prompt I Used:</strong>
+            <p>"Act as an AI autocoding web developer. I need to complete my CSIT 212 Final Project by building a public website completely through prompting, with no manual coding by me. Create a clean game strategy wiki focused on Minecraft Survival Base Strategy. Include a homepage, a strategy guides page, a quick tips page, and a project process page. Use GitHub Pages for deployment. The site should have guides on: base location, mob defense, storage layout, farms, mining setup, lighting, and expansion planning."</p>
+          </div>
+          <div class="pe-result">
+            <strong>✅ What This Produced:</strong>
+            <p>This was my primary project prompt. Claude designed the full site architecture — four HTML pages (index.html, guides.html, tips.html, process.html), a CSS stylesheet, and a JavaScript file. It created the SurvivalCraft Wiki brand, navigation system, and all page layouts, plus provided complete GitHub Pages deployment instructions.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="proc-entry">
+        <div class="pe-num">Prompt 2</div>
+        <div class="pe-body">
+          <div class="pe-prompt">
+            <strong>The Prompt I Used:</strong>
+            <p>"Create a 'Best Base Types' section comparing Cave Base, Mountain Base, Underground Base, and Village Base. Include pros and cons for each, defense/resource/expansion/beginner ratings shown as visual progress bars, and a brief description of each type."</p>
+          </div>
+          <div class="pe-result">
+            <strong>✅ What This Produced:</strong>
+            <p>Claude created detailed comparison cards for all four base types on the guides page, each with color-coded animated progress bars showing four rating categories (Defense, Resources, Expansion, Beginner-friendliness), pros/cons lists, and descriptive summaries — all structured using HTML/CSS with no images needed.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="proc-entry">
+        <div class="pe-num">Prompt 3</div>
+        <div class="pe-body">
+          <div class="pe-prompt">
+            <strong>The Prompt I Used:</strong>
+            <p>"Add a Quick Tips page with 12+ short practical tips displayed in colorful cards, a Top 10 Beginner Mistakes section with problem and fix for each mistake, a clickable Day 1 Survival Checklist, and a Pro-Level Advice section."</p>
+          </div>
+          <div class="pe-result">
+            <strong>✅ What This Produced:</strong>
+            <p>Claude built the full tips.html page with 12 tip cards in a masonry-style grid, 10 detailed mistake cards each with a problem description and fix, an interactive Day 1 checklist where items can be checked off by clicking, and 6 pro-level tips organized in a clean grid layout.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="proc-entry">
+        <div class="pe-num">Prompt 4</div>
+        <div class="pe-body">
+          <div class="pe-prompt">
+            <strong>The Prompt I Used:</strong>
+            <p>"Design a modern wiki-style website with a Minecraft-inspired pixel art aesthetic. Use a dark theme with green accents, a pixel font for headers, card-based layouts, tier tables for biome ratings, ore depth tables, a defense layer diagram, a mining layout diagram, a farm priority list, and a base expansion phase timeline. Make it fully mobile responsive."</p>
+          </div>
+          <div class="pe-result">
+            <strong>✅ What This Produced:</strong>
+            <p>Claude designed the complete CSS stylesheet with a dark Minecraft-inspired theme (dark backgrounds, bright green accents), Google Fonts Righteous for display text and Nunito for body text, pixel art block decorations, animated rating bars, tier tables, a visual defense layer stack diagram, a mining branch diagram built in pure CSS, and a full responsive mobile layout.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="proc-entry">
+        <div class="pe-num">Prompt 5</div>
+        <div class="pe-body">
+          <div class="pe-prompt">
+            <strong>The Prompt I Used:</strong>
+            <p>"Add interactive JavaScript features: a rotating quick tips banner on the homepage, a smooth scroll navigation system, a mobile hamburger menu toggle, and any other helpful interactive elements."</p>
+          </div>
+          <div class="pe-result">
+            <strong>✅ What This Produced:</strong>
+            <p>Claude wrote the JavaScript file with a rotating quick-tip banner that cycles through 15+ tips on the homepage, a mobile hamburger menu toggle, smooth anchor scrolling for the in-page guide navigation, and interactive Day 1 checklist items that can be toggled as done.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="proc-entry">
+        <div class="pe-num">Prompt 6</div>
+        <div class="pe-body">
+          <div class="pe-prompt">
+            <strong>The Prompt I Used:</strong>
+            <p>"Give me complete step-by-step instructions to deploy this Minecraft strategy wiki publicly using GitHub Pages, so it has a real shareable URL. I should not write any code myself — I only need to follow the instructions."</p>
+          </div>
+          <div class="pe-result">
+            <strong>✅ What This Produced:</strong>
+            <p>Claude produced numbered deployment instructions: creating a GitHub account, making a new public repository, uploading all project files, enabling GitHub Pages in the repository settings, and getting the final live URL. This allowed the completed site to be deployed publicly without writing a single line of deployment code.</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- DEPLOYMENT STEPS -->
+    <section class="proc-section">
+      <h2 class="proc-title">🚀 GitHub Pages Deployment</h2>
+      <div class="deploy-box">
+        <ol class="deploy-steps">
+          <li>Go to <strong>github.com</strong> and create a free account (or log in).</li>
+          <li>Click the <strong>"+"</strong> icon → <strong>"New repository."</strong> Name it <code>minecraft-wiki</code>. Set it to <strong>Public</strong>. Click "Create repository."</li>
+          <li>Click <strong>"uploading an existing file"</strong> and drag all 5 project files: <code>index.html</code>, <code>guides.html</code>, <code>tips.html</code>, <code>process.html</code>, <code>style.css</code>, <code>script.js</code>.</li>
+          <li>Click <strong>"Commit changes."</strong></li>
+          <li>Go to <strong>Settings → Pages</strong> (left sidebar). Under "Branch," select <code>main</code> and click Save.</li>
+          <li>Wait about 60 seconds. Your site is live at:<br/><code>https://YOUR-USERNAME.github.io/minecraft-wiki/</code></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FUTURE IMPROVEMENT PROMPTS -->
+    <section class="proc-section">
+      <h2 class="proc-title">🔮 Future Improvement Prompts</h2>
+      <p style="color:var(--text-muted);margin-bottom:1.5rem;">These prompts can be copy-pasted into Claude to upgrade the site later:</p>
+      <div class="future-prompts">
+        <div class="fp-item">
+          <span class="fp-icon">🔍</span>
+          <div><strong>Search Feature:</strong> "Add a working search bar to the SurvivalCraft Wiki that filters guide cards and tips by keyword as the user types."</div>
+        </div>
+        <div class="fp-item">
+          <span class="fp-icon">🌙</span>
+          <div><strong>Light Mode:</strong> "Add a dark/light mode toggle to the wiki. The light mode should use a warm parchment-colored background like an old book."</div>
+        </div>
+        <div class="fp-item">
+          <span class="fp-icon">📊</span>
+          <div><strong>Base Builder Quiz:</strong> "Add a 'Which Base Type is Right for Me?' quiz page that asks players 5 questions about their play style and recommends a base type."</div>
+        </div>
+        <div class="fp-item">
+          <span class="fp-icon">🗺️</span>
+          <div><strong>More Guides:</strong> "Add a new guide page for Nether strategy, including how to build a safe Nether base, what resources to get in the Nether first, and how to survive your first visit."</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REFLECTION -->
+    <section class="proc-section">
+      <h2 class="proc-title">💭 Reflection</h2>
+      <div class="reflection-box">
+        <p>This project demonstrates that AI tools like Claude can produce fully functional, multi-page, content-rich websites entirely from natural language instructions. No code was manually written. Each prompt described a feature, layout, or piece of content in plain English, and Claude generated all of the HTML structure, CSS styling, JavaScript behavior, and written content in response.</p>
+        <br/>
+        <p>The result is a real, publicly deployed website with 4 pages, 7 strategy guides, 10 beginner mistake breakdowns, 12+ quick tips, interactive features, and a complete Minecraft-themed design — all created through prompting alone. This process shows that AI autocoding tools have reached a point where web development is accessible to anyone who can clearly describe what they want.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><span class="brand-icon">⛏️</span> SurvivalCraft<span class="brand-accent">Wiki</span></div>
+      <p>A Minecraft Survival Base Strategy resource &bull; CSIT 212 Final Project &bull; Built with AI 🤖</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
